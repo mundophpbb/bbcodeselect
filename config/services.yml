@@ -1,0 +1,5 @@
+services:
+    mundophpbb.bbcodeselect.listener:
+        class: mundophpbb\bbcodeselect\event\listener
+        tags:
+            - { name: event.listener }
